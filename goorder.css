@@ -71,3 +71,15 @@ hr,.border-bottom,.border-top{border-color:var(--ml-mint)!important}
 /* poprawki po teście na sklepie */
 .navbar .navbar-toggler svg{filter:brightness(0) invert(1)}
 .cart-vouchers,.cart-vouchers span{color:var(--ml-green)!important}
+
+/* parallax banera */
+.hero{padding:0;height:474px;background:#D8E2DC}
+.hero .hero-bg{display:none}
+.hero .hero-content,.hero .big-image-container{position:absolute;inset:0;width:100%;height:100%;max-width:none;margin:0;border:0;border-radius:0;box-shadow:none}
+.hero .big-image-container{background-size:cover}
+@supports (animation-timeline:scroll()){
+@media (prefers-reduced-motion:no-preference){
+.hero .big-image-container{animation:ml-parallax linear both;animation-timeline:scroll(root);animation-range:0px 540px}
+}
+}
+@keyframes ml-parallax{from{transform:translateY(0) scale(1)}to{transform:translateY(240px) scale(1.08)}}
