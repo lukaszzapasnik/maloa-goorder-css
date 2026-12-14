@@ -1,0 +1,69 @@
+/* Ma'Loa – styl sklepu GoOrder (pole "Link do css": Sklepy > Wygląd Twojego sklepu)
+   Kolory z maloa.com. Strona używa płatnego fontu Brandon; tu zastępczo Jost (Google Fonts). */
+@import url('https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700;800&display=swap');
+
+:root{
+  --ml-green:#004443; --ml-green-hover:#00544E; --ml-sage:#7C9A98; --ml-mint:#D8E2DC;
+  --ml-bg:#F4F7F5; --ml-paper:#FFFFFF; --ml-ink:#2F333A; --ml-muted:#555555;
+  --ml-font:'Jost',Arial,sans-serif;
+  --bs-primary:#004443; --bs-primary-rgb:0,68,67;
+  --bs-link-color:#004443; --bs-link-hover-color:#00544E;
+  --bs-body-color:#2F333A; --bs-body-bg:#F4F7F5; --bs-body-font-family:'Jost',Arial,sans-serif;
+}
+
+/* baza */
+html,body,.App,.main,.main-content,.menu-page{background:var(--ml-bg)!important;color:var(--ml-ink);font-family:var(--ml-font)!important}
+body,.card,.card-text,.form-control,.nav-link,.btn,input,select,textarea{font-family:var(--ml-font)}
+a{color:var(--ml-green)} a:hover{color:var(--ml-green-hover)}
+:focus-visible{outline:3px solid var(--ml-sage)!important;outline-offset:2px}
+
+/* nawigacja i baner */
+.navbar,.promo-top-banner{background:var(--ml-green)!important;color:#fff!important}
+.navbar-brand,.logo-text,.navbar .btn-icon{color:#fff!important}
+.navbar-brand,.logo-text{font-weight:800;text-transform:uppercase;letter-spacing:.04em}
+.btn-icon{border-radius:999px!important;min-width:44px;min-height:44px}
+
+/* kategorie */
+.nav-categories-wrapper,.nav-tabs-top{background:var(--ml-bg)!important;border-bottom:1px solid var(--ml-mint)!important}
+.nav-link{color:var(--ml-muted)!important;font-weight:500}
+.nav-link.active{color:var(--ml-green)!important;border-bottom:3px solid var(--ml-green)!important;font-weight:700}
+h1,h2,h3,.menu-category-header h4,.menu-category-header .h4{
+  color:var(--ml-green);font-weight:800;text-transform:uppercase;letter-spacing:.02em}
+
+/* karty produktów */
+.menu-item .card,.card{background:var(--ml-paper)!important;border:1px solid var(--ml-mint)!important;border-radius:16px!important;box-shadow:none!important;overflow:hidden;transition:transform .25s,box-shadow .25s}
+.menu-item:hover .card{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,68,67,.12)!important}
+.menu-item .card img,.card-img{object-fit:cover!important;border-radius:12px}
+.card-title{color:var(--ml-green)!important;font-weight:700;font-size:17px;text-transform:uppercase;line-height:1.25}
+.card-text{color:var(--ml-muted)!important;font-size:13px}
+.price,.price-bottom{color:var(--ml-ink)!important;font-weight:700;font-size:17px}
+.rounded-icon{background:var(--ml-mint)!important;color:var(--ml-green)!important}
+
+/* przyciski */
+.btn-primary,.btn-success,.btn-add,.btn-checkout,button[type=submit]{
+  background:var(--ml-green)!important;border:1px solid var(--ml-green)!important;color:#fff!important;
+  border-radius:999px!important;min-height:48px;padding:10px 24px;font-weight:700;text-transform:uppercase}
+.btn-primary:hover,.btn-success:hover,.btn-add:hover,.btn-checkout:hover,button[type=submit]:hover{
+  background:var(--ml-green-hover)!important;border-color:var(--ml-green-hover)!important}
+.btn-outline-primary,.btn-outline-secondary,.btn-secondary,.btn-light{
+  background:transparent!important;border:1px solid var(--ml-green)!important;color:var(--ml-green)!important;border-radius:999px!important}
+.btn:disabled,.btn.disabled{background:var(--ml-mint)!important;border-color:var(--ml-mint)!important;color:var(--ml-muted)!important}
+
+/* pola, okna, koszyk */
+.form-control,input[type=text],input[type=search],input[type=tel],input[type=email],select,textarea{
+  background:var(--ml-paper)!important;border:1px solid var(--ml-sage)!important;border-radius:10px!important;min-height:48px}
+.form-control:focus{border-color:var(--ml-green)!important;box-shadow:0 0 0 3px rgba(0,68,67,.2)!important}
+.modal-content,.offcanvas,.dropdown-menu,.list-group-item{background:var(--ml-paper)!important;border-color:var(--ml-mint)!important;border-radius:14px}
+.modal-title,.offcanvas-title{color:var(--ml-green);font-weight:700}
+.badge,.cart-count{background:var(--ml-green)!important;color:#fff!important}
+hr,.border-bottom,.border-top{border-color:var(--ml-mint)!important}
+
+/* stopka */
+.footer-store{background:var(--ml-green)!important;border-radius:16px}
+.footer-store,.footer-store *{color:#fff!important}
+
+@media (max-width:760px){
+  .menu-category-header h4,.menu-category-header .h4{font-size:22px}
+  .card-title{font-size:16px}
+}
+@media (prefers-reduced-motion:reduce){.menu-item:hover .card{transform:none}}
