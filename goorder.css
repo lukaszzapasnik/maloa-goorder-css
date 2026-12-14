@@ -83,3 +83,9 @@ hr,.border-bottom,.border-top{border-color:var(--ml-mint)!important}
 }
 }
 @keyframes ml-parallax{from{transform:translateY(0) scale(1)}to{transform:translateY(240px) scale(1.08)}}
+
+/* tło banera stoi przy scrollowaniu */
+.hero{clip-path:inset(0)}
+.hero .big-image-container{position:fixed!important;inset:auto!important;top:64px!important;left:calc(50% - min(398px,50vw))!important;width:min(796px,100vw)!important;height:474px!important;animation:none!important;transform:none!important}
+/* margines tekstu na kafelkach */
+.menu-item .card .card-body{padding:0 10px 12px!important}
