@@ -67,3 +67,7 @@ hr,.border-bottom,.border-top{border-color:var(--ml-mint)!important}
   .card-title{font-size:16px}
 }
 @media (prefers-reduced-motion:reduce){.menu-item:hover .card{transform:none}}
+
+/* poprawki po teście na sklepie */
+.navbar .navbar-toggler svg{filter:brightness(0) invert(1)}
+.cart-vouchers,.cart-vouchers span{color:var(--ml-green)!important}
